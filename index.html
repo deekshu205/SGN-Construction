@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury home construction — design and build your dream home with quality, trust, and innovation.">
+  <title>SGN Construction | Luxury Home Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="SGN Construction Home">
+        <img src="assets/logo.png" alt="SGN Construction Logo" class="logo-img">
+        <div class="logo-text">
+          <span class="logo-title">SGN</span>
+          <span class="logo-subtitle">Construction</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-gold nav-cta">Get Free Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tag fade-up">Premium Home Construction</p>
+      <h1 class="hero-title fade-up">Building Your Dream Home Starts Here</h1>
+      <p class="hero-sub fade-up">We design and construct beautiful homes with quality, trust, and innovation.</p>
+      <div class="hero-buttons fade-up">
+        <a href="#contact" class="btn btn-gold btn-lg">Get Free Quote</a>
+        <a href="#projects" class="btn btn-outline btn-lg">Explore Projects</a>
+      </div>
+      <div class="hero-stats fade-up">
+        <div class="stat-card glass">
+          <span class="stat-number" id="homesBuiltStat" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Homes Built</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-card glass">
+          <span class="stat-number" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Crafting Architectural Excellence</h2>
+        <p class="section-desc">For over 5 years, we've transformed visions into stunning living spaces — combining modern design with uncompromising craftsmanship.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive House -->
+  <section class="section house-section" id="house">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Explore Our Home</span>
+        <h2 class="section-title">Your Journey Through Every Room</h2>
+        <p class="section-desc">Click on any part of the house to discover our specialized services.</p>
+      </div>
+      <div class="house-wrapper">
+        <div class="house-illustration" id="houseIllustration">
+          <svg viewBox="0 0 800 600" class="house-svg" xmlns="http://www.w3.org/2000/svg">
+            <!-- Sky background -->
+            <rect width="800" height="600" fill="#f5f5f5"/>
+            <!-- Ground -->
+            <rect x="0" y="480" width="800" height="120" fill="#e8e8e8"/>
+            <!-- Foundation -->
+            <g class="house-part" data-room="foundation" tabindex="0" role="button" aria-label="Foundation - Construction Process">
+              <rect x="180" y="460" width="440" height="30" fill="#9ca3af" rx="2"/>
+              <text x="400" y="480" text-anchor="middle" fill="#fff" font-size="11" font-family="Poppins,sans-serif" font-weight="500">Foundation</text>
+            </g>
+            <!-- Main structure -->
+            <rect x="200" y="200" width="400" height="260" fill="#fff" stroke="#d1d5db" stroke-width="2"/>
+            <!-- Roof -->
+            <g class="house-part" data-room="roof" tabindex="0" role="button" aria-label="Roof - Architectural Design">
+              <polygon points="400,80 160,220 640,220" fill="#374151" stroke="#1f2937" stroke-width="2"/>
+              <text x="400" y="170" text-anchor="middle" fill="#fff" font-size="13" font-family="Poppins,sans-serif" font-weight="500">Roof</text>
+            </g>
+            <!-- Garage -->
+            <g class="house-part" data-room="garage" tabindex="0" role="button" aria-label="Garage - Parking Design">
+              <rect x="200" y="340" width="120" height="120" fill="#e5e7eb" stroke="#d1d5db" stroke-width="1"/>
+              <rect x="220" y="380" width="80" height="80" fill="#6b7280" rx="2"/>
+              <text x="260" y="365" text-anchor="middle" fill="#374151" font-size="11" font-family="Poppins,sans-serif">Garage</text>
+            </g>
+            <!-- Living Room -->
+            <g class="house-part" data-room="living" tabindex="0" role="button" aria-label="Living Room - Interior Design">
+              <rect x="340" y="240" width="120" height="100" fill="#fef3c7" stroke="#d1d5db" stroke-width="1"/>
+              <rect x="360" y="290" width="30" height="20" fill="#92400e" rx="2"/>
+              <text x="400" y="275" text-anchor="middle" fill="#374151" font-size="11" font-family="Poppins,sans-serif">Living Room</text>
+            </g>
+            <!-- Kitchen -->
+            <g class="house-part" data-room="kitchen" tabindex="0" role="button" aria-label="Kitchen - Modular Kitchen">
+              <rect x="480" y="240" width="100" height="100" fill="#fce7f3" stroke="#d1d5db" stroke-width="1"/>
+              <rect x="500" y="260" width="60" height="8" fill="#c084fc" rx="1"/>
+              <rect x="500" y="280" width="60" height="8" fill="#c084fc" rx="1"/>
+              <text x="530" y="310" text-anchor="middle" fill="#374151" font-size="11" font-family="Poppins,sans-serif">Kitchen</text>
+            </g>
+            <!-- Bedroom -->
+            <g class="house-part" data-room="bedroom" tabindex="0" role="button" aria-label="Bedroom - Bedroom Design">
+              <rect x="340" y="360" width="100" height="100" fill="#dbeafe" stroke="#d1d5db" stroke-width="1"/>
+              <rect x="370" y="410" width="40" height="30" fill="#93c5fd" rx="2"/>
+              <text x="390" y="395" text-anchor="middle" fill="#374151" font-size="11" font-family="Poppins,sans-serif">Bedroom</text>
+            </g>
+            <!-- Bathroom -->
+            <g class="house-part" data-room="bathroom" tabindex="0" role="button" aria-label="Bathroom - Bathroom Design">
+              <rect x="460" y="360" width="80" height="100" fill="#e0f2fe" stroke="#d1d5db" stroke-width="1"/>
+              <circle cx="500" cy="410" r="15" fill="#7dd3fc" stroke="#0ea5e9" stroke-width="1"/>
+              <text x="500" y="445" text-anchor="middle" fill="#374151" font-size="10" font-family="Poppins,sans-serif">Bathroom</text>
+            </g>
+            <!-- Garden -->
+            <g class="house-part" data-room="garden" tabindex="0" role="button" aria-label="Garden - Landscaping">
+              <ellipse cx="680" cy="420" rx="80" ry="50" fill="#86efac" stroke="#22c55e" stroke-width="1"/>
+              <circle cx="660" cy="400" r="20" fill="#22c55e"/>
+              <circle cx="700" cy="410" r="15" fill="#16a34a"/>
+              <text x="680" y="425" text-anchor="middle" fill="#166534" font-size="11" font-family="Poppins,sans-serif" font-weight="500">Garden</text>
+            </g>
+            <!-- Windows -->
+            <rect x="250" y="250" width="40" height="50" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+            <rect x="550" y="250" width="40" height="50" fill="#bfdbfe" stroke="#93c5fd" stroke-width="1"/>
+          </svg>
+          <div class="house-tooltip" id="houseTooltip"></div>
+        </div>
+        <div class="house-detail glass" id="houseDetail">
+          <div class="house-detail-content">
+            <span class="detail-icon" id="detailIcon">🏠</span>
+            <h3 id="detailTitle">Select a Room</h3>
+            <p id="detailDesc">Click on any area of the house to explore our services for that space.</p>
+            <a href="#services" class="btn btn-gold btn-sm" id="detailLink">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Room Detail Panels (hidden, shown on click) -->
+  <div class="room-panels" id="roomPanels">
+    <section class="room-panel" id="panel-roof" data-room="roof">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Architectural Design</h3>
+          <p>Our architects craft stunning rooflines and structural forms that define your home's character — from flat modern profiles to dramatic pitched designs.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-living" data-room="living">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Interior Design</h3>
+          <p>Transform your living spaces with curated interiors — premium materials, bespoke furniture, and lighting that creates warmth and sophistication.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-kitchen" data-room="kitchen">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Modular Kitchen</h3>
+          <p>State-of-the-art modular kitchens with smart storage, premium countertops, and appliances tailored to your culinary lifestyle.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-bedroom" data-room="bedroom">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Bedroom Design</h3>
+          <p>Serene retreats designed for rest and relaxation — custom wardrobes, ambient lighting, and luxurious finishes throughout.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-bathroom" data-room="bathroom">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Bathroom Design</h3>
+          <p>Spa-inspired bathrooms featuring premium fixtures, natural stone, rainfall showers, and intelligent storage solutions.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-garden" data-room="garden">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Landscaping</h3>
+          <p>Lush gardens, outdoor living spaces, and sustainable landscaping that extend your home's elegance into nature.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-garage" data-room="garage">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Parking Design</h3>
+          <p>Smart parking solutions — covered carports, multi-vehicle garages, and EV charging integration for modern living.</p>
+        </div>
+      </div>
+    </section>
+    <section class="room-panel" id="panel-foundation" data-room="foundation">
+      <div class="container">
+        <div class="room-panel-inner glass">
+          <button class="panel-close" aria-label="Close">&times;</button>
+          <h3>Construction Process</h3>
+          <p>Built on solid foundations — our rigorous construction methodology ensures durability, safety, and lasting quality.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">End-to-End Home Solutions</h2>
+        <p class="section-desc">From blueprint to handover, we handle every detail of your luxury home.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🏗️</div>
+          <h3>House Construction</h3>
+          <p>Complete turnkey construction with premium materials and expert supervision.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🛋️</div>
+          <h3>Interior Design</h3>
+          <p>Bespoke interiors that reflect your lifestyle and aesthetic vision.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🔨</div>
+          <h3>Renovation</h3>
+          <p>Transform existing spaces with modern upgrades and structural improvements.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">📐</div>
+          <h3>Architecture</h3>
+          <p>Innovative architectural designs tailored to your plot and preferences.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🏛️</div>
+          <h3>Structural Engineering</h3>
+          <p>Engineering excellence ensuring safety, stability, and code compliance.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">⚡</div>
+          <h3>Electrical</h3>
+          <p>Smart home wiring, lighting design, and energy-efficient systems.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🚿</div>
+          <h3>Plumbing</h3>
+          <p>Premium plumbing installations with water conservation technology.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🍳</div>
+          <h3>Modular Kitchen</h3>
+          <p>Custom modular kitchens with international-grade fittings and finishes.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🌿</div>
+          <h3>Landscaping</h3>
+          <p>Beautiful outdoor spaces, gardens, and hardscape design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">Explore our finest luxury homes delivered across the region.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Skyline Villa</h3>
+            <div class="project-meta">
+              <span>4,200 sq ft</span>
+              <span>₹2.8 Cr</span>
+              <span>14 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Horizon Estate</h3>
+            <div class="project-meta">
+              <span>6,500 sq ft</span>
+              <span>₹4.5 Cr</span>
+              <span>18 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Azure Residence</h3>
+            <div class="project-meta">
+              <span>3,800 sq ft</span>
+              <span>₹2.2 Cr</span>
+              <span>12 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Stonehaven Manor</h3>
+            <div class="project-meta">
+              <span>5,100 sq ft</span>
+              <span>₹3.6 Cr</span>
+              <span>16 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Meridian Heights</h3>
+            <div class="project-meta">
+              <span>4,800 sq ft</span>
+              <span>₹3.1 Cr</span>
+              <span>15 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+        <article class="project-card fade-in">
+          <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800&q=80')"></div>
+          <div class="project-info">
+            <h3>Golden Oak Retreat</h3>
+            <div class="project-meta">
+              <span>7,200 sq ft</span>
+              <span>₹5.2 Cr</span>
+              <span>20 months</span>
+            </div>
+            <button class="btn btn-outline btn-sm project-btn">View Details</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Portfolio Gallery</span>
+        <h2 class="section-title">Visual Inspiration</h2>
+        <p class="section-desc">Experience our signature creations in a continuous 360° circular showcase. Drag or click any project to view.</p>
+      </div>
+    </div>
+
+    <!-- Circular 3D Rotating Showcase -->
+    <div class="circular-gallery-stage" id="circularGalleryStage">
+      <div class="circular-gallery-carousel" id="circularGalleryCarousel">
+        <div class="circular-card" style="--index: 0;" data-title="Kerala Heritage Residence" data-tag="Traditional & Modern Fusion">
+          <img src="photos/66%20Kerala-Style%20Homes%20That%20Blend%20Heritage%20and%20Serenity%20-%20Spesh%20View.jpg" alt="Kerala Heritage Residence" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Heritage Fusion</span>
+            <h4>Kerala Heritage Residence</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 1;" data-title="Artisan Luxury Interiors" data-tag="Bespoke Craftsmanship">
+          <img src="photos/Bold%20colours,%20timeless%20craftsmanship,%20intricate%20details%20and%20a%20little%20bit%20of%20drama.jpg" alt="Artisan Luxury Interiors" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Interior Craft</span>
+            <h4>Artisan Luxury Interiors</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 2;" data-title="Contemporary South Indian Living" data-tag="Living Spaces">
+          <img src="photos/Chennai%20Living%20Room_%20South%20Indian%20Meets%20Contemporary.jpg" alt="Contemporary South Indian Living" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Living Spaces</span>
+            <h4>Contemporary Living Room</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 3;" data-title="Signature Modern Villa" data-tag="Architectural Design">
+          <img src="photos/download%20(2).jpg" alt="Signature Modern Villa" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Architecture</span>
+            <h4>Signature Modern Villa</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 4;" data-title="Grand Estate Facade" data-tag="Exterior Elevation">
+          <img src="photos/download%20(3).jpg" alt="Grand Estate Facade" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Elevation</span>
+            <h4>Grand Estate Facade</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 5;" data-title="Minimalist Horizon Home" data-tag="Luxury Residence">
+          <img src="photos/download%20(4).jpg" alt="Minimalist Horizon Home" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Minimalist Luxury</span>
+            <h4>Minimalist Horizon Home</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 6;" data-title="Courtyard Glass Manor" data-tag="Contemporary Architecture">
+          <img src="photos/download%20(5).jpg" alt="Courtyard Glass Manor" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Contemporary</span>
+            <h4>Courtyard Glass Manor</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 7;" data-title="Serene Master Suite" data-tag="Bedroom & Decor">
+          <img src="photos/Energy%20balanced%20Bedroom%20design%20and%20decore.jpg" alt="Serene Master Suite" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Master Suite</span>
+            <h4>Serene Bedroom Design</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 8;" data-title="Italian Stone Spa Bath" data-tag="Premium Bathroom">
+          <img src="photos/Modern%20Bathroom%20Tile%20Design%20Ideas%20for%20a%20Luxury%20Look%20%F0%9F%9A%BF%E2%9C%A8.jpg" alt="Italian Stone Spa Bath" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Spa Bathroom</span>
+            <h4>Italian Stone Spa Bath</h4>
+          </div>
+        </div>
+        <div class="circular-card" style="--index: 9;" data-title="Open Concept Chef Kitchen" data-tag="Modular Kitchen & Lounge">
+          <img src="photos/open%20kitchen%20and%20living%20room%20ideas.jpg" alt="Open Concept Chef Kitchen" loading="lazy">
+          <div class="circular-card-overlay">
+            <span class="card-tag">Modular Kitchen</span>
+            <h4>Open Concept Chef Kitchen</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Controls -->
+    <div class="gallery-controls">
+      <button class="gallery-ctrl-btn" id="btnGalleryPrev" aria-label="Rotate Left">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <button class="gallery-ctrl-btn play-pause" id="btnGalleryToggle" aria-label="Toggle Auto-Rotation">
+        <span id="galleryToggleIcon">⏸</span>
+        <span id="galleryToggleText">Pause</span>
+      </button>
+      <button class="gallery-ctrl-btn" id="btnGalleryNext" aria-label="Rotate Right">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="gallery-lightbox" id="galleryLightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+      <img id="lightboxImg" src="" alt="Enlarged gallery photo">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section timeline-section" id="process">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">How We Work</span>
+        <h2 class="section-title">Construction Process</h2>
+        <p class="section-desc">A transparent, step-by-step journey from vision to your dream home.</p>
+      </div>
+      <div class="timeline-wrapper">
+        <div class="timeline-track">
+          <div class="timeline-progress" id="timelineProgress"></div>
+        </div>
+        <div class="timeline-steps">
+          <div class="timeline-step active" data-step="1">
+            <div class="step-dot"></div>
+            <span class="step-num">01</span>
+            <h4>Consultation</h4>
+            <p>Understanding your vision, budget, and requirements.</p>
+          </div>
+          <div class="timeline-step" data-step="2">
+            <div class="step-dot"></div>
+            <span class="step-num">02</span>
+            <h4>Planning</h4>
+            <p>Site analysis, feasibility study, and project roadmap.</p>
+          </div>
+          <div class="timeline-step" data-step="3">
+            <div class="step-dot"></div>
+            <span class="step-num">03</span>
+            <h4>Design</h4>
+            <p>Architectural plans, 3D renders, and material selection.</p>
+          </div>
+          <div class="timeline-step" data-step="4">
+            <div class="step-dot"></div>
+            <span class="step-num">04</span>
+            <h4>Approval</h4>
+            <p>Permits, regulatory compliance, and final sign-off.</p>
+          </div>
+          <div class="timeline-step" data-step="5">
+            <div class="step-dot"></div>
+            <span class="step-num">05</span>
+            <h4>Construction</h4>
+            <p>Expert build with quality checks at every stage.</p>
+          </div>
+          <div class="timeline-step" data-step="6">
+            <div class="step-dot"></div>
+            <span class="step-num">06</span>
+            <h4>Handover</h4>
+            <p>Final inspection, documentation, and key delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonial-carousel">
+        <button class="carousel-btn prev" id="testimonialPrev" aria-label="Previous">&#8249;</button>
+        <div class="carousel-track" id="testimonialTrack">
+          <div class="testimonial-card glass active">
+            <div class="stars">★★★★★</div>
+            <p>"SGN Construction exceeded every expectation. Our villa was delivered on time with impeccable quality. The team was professional throughout."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Rajesh Kumar">
+              <div>
+                <strong>Rajesh Kumar</strong>
+                <span>Skyline Villa, Bangalore</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass">
+            <div class="stars">★★★★★</div>
+            <p>"From design to handover, the experience was seamless. They truly understand luxury construction and attention to detail."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Priya Sharma">
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Horizon Estate, Hyderabad</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass">
+            <div class="stars">★★★★★</div>
+            <p>"The modular kitchen and interior design team created our dream home. Worth every penny — highly recommended!"</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Arun Menon">
+              <div>
+                <strong>Arun Menon</strong>
+                <span>Azure Residence, Chennai</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass">
+            <div class="stars">★★★★★</div>
+            <p>"Transparent pricing, regular updates, and stunning results. SGN Construction built our forever home with care and precision."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Ananya Reddy">
+              <div>
+                <strong>Ananya Reddy</strong>
+                <span>Stonehaven Manor, Pune</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" id="testimonialNext" aria-label="Next">&#8250;</button>
+        <div class="carousel-dots" id="testimonialDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">How long does it take to build a luxury home?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Typically 12–24 months depending on size, design complexity, and customization level. We provide a detailed timeline during consultation.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Do you provide architectural design services?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Yes. Our in-house architects create custom designs, 3D visualizations, and handle all regulatory approvals.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">What warranties do you offer?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>We provide a 10-year structural warranty and 2-year warranty on finishes and fixtures.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I customize the design during construction?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>Minor modifications are possible during early stages. Major changes after approval may affect timeline and budget.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Start Your Dream Home Journey</h2>
+          <p class="section-desc">Fill out the form and our team will reach out within 24 hours for a free consultation.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div><strong>Phone</strong><p>+91 9972792652</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div><strong>Email</strong><p>sgnconstruction26@gmail.com</p></div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div><strong>Office</strong><p>Mysore, Karnataka</p></div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" required placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" required placeholder="+91 9972792652">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" required placeholder="you@email.com">
+            </div>
+            <div class="form-group">
+              <label for="city">City *</label>
+              <input type="text" id="city" required placeholder="Your city">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="plotLocation">Plot Location</label>
+            <input type="text" id="plotLocation" placeholder="Area / locality of your plot">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactPlotSize">Plot Size (sq ft)</label>
+              <input type="number" id="contactPlotSize" placeholder="e.g. 2400">
+            </div>
+            <div class="form-group">
+              <label for="contactBudget">Budget</label>
+              <select id="contactBudget">
+                <option value="">Select budget range</option>
+                <option value="50L-1Cr">₹50L – ₹1 Cr</option>
+                <option value="1Cr-2Cr">₹1 Cr – ₹2 Cr</option>
+                <option value="2Cr-5Cr">₹2 Cr – ₹5 Cr</option>
+                <option value="5Cr+">₹5 Cr+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactConstructionType">Construction Type</label>
+              <select id="contactConstructionType">
+                <option value="">Select type</option>
+                <option value="standard">Standard</option>
+                <option value="premium">Premium</option>
+                <option value="luxury">Luxury</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="startDate">Preferred Start Date</label>
+              <input type="date" id="startDate">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your dream home..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-lg btn-block">Request Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" aria-label="SGN Construction Home">
+            <img src="assets/logo.png" alt="SGN Construction Logo" class="logo-img">
+            <div class="logo-text">
+              <span class="logo-title">SGN</span>
+              <span class="logo-subtitle">Construction</span>
+            </div>
+          </a>
+          <p>Building luxury homes with quality, trust, and innovation since 2020.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="LinkedIn">Li</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="#services">House Construction</a>
+          <a href="#services">Interior Design</a>
+          <a href="#services">Architecture</a>
+          <a href="#services">Landscaping</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Office Address</h4>
+          <p>Mysore, Karnataka</p>
+          <div class="footer-map">
+            <iframe src="https://maps.google.com/maps?q=Mysore,%20Karnataka&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="150" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Office location"></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SGN Construction. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="https://wa.me/919972792652" class="float-btn whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <button type="button" class="float-btn call" id="floatCallBtn" aria-label="Copy Phone Number" title="Click to copy phone number">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </button>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal">
+    <div class="modal-content glass">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-icon">✓</div>
+      <h3>Enquiry Submitted!</h3>
+      <p>Thank you for reaching out. Our team will contact you within 24 hours.</p>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
